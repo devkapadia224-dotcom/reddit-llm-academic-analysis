@@ -1,0 +1,1095 @@
+subreddit,title,body,url
+csmajors,Undergraduate CS thesis ideas combining 1–2 ML/AI techniques to improve existing systems (not pure RAG),"Hi everyone, I’m a 3rd undergraduate CS student in the Philippines currently looking for a thesis topic focused on improving an existing information system rather than building something entirely new.
+
+I’m specifically interested in combining one or two ML/DL/AI techniques (e.g., classification + prediction, NLP + sentiment analysis) in a way that is:
+
+-Technically feasible for undergrad level
+
+-Not just a single off-the-shelf model
+
+-Applicable to real-world systems (e.g., school systems, cooperatives, inventory, LMS, local government systems)
+
+Constraints:
+
+-Prefer software-based systems (no robotics / heavy hardware)
+
+-Avoiding pure RAG-only systems, since these are already common
+
+-Limited to 1–2 core algorithms for clarity and evaluation
+
+-Bonus if applicable to developing country contexts
+
+Examples I’m trying to avoid:
+
+-Pure sentiment analysis dashboards
+
+-Plain CNN image classifiers with no system integration
+
+I'd appreciate suggestions on:
+
+-Suitable system domains
+
+-Algorithm combinations that make sense together
+
+-How these combinations actually improve an existing system
+
+Thanks!",https://www.reddit.com/r/csMajors/comments/1qo5t47/undergraduate_cs_thesis_ideas_combining_12_mlai/
+csmajors,"After passing interviews, what do companies expect entry-level new grads to know on day one?","Assuming a new grad passes the interview process (coding/DSA, basic system design, behavioral), what do teams realistically expect them to know when they start? For example, in an entry-level backend role, what level of backend knowledge is typically expected on day one versus learned during onboarding? Is it normal to learn everything backend-wise from scratch on the job, or do companies expect new grads to already know backend fundamentals from their own stack?",https://www.reddit.com/r/csMajors/comments/1qo4tvk/after_passing_interviews_what_do_companies_expect/
+csmajors,Sixth Street Interview Process,"Just received an invite to complete a take home assignment for their SWE internship. Anyone have insight into the interview process or their intern program in general? What’s the resume value like, as I already have offers on the table and considering whether undergoing the process is worth my time",https://www.reddit.com/r/csMajors/comments/1qnzvjj/sixth_street_interview_process/
+college,Are students dumber?,"I am a 37-year-old student pursuing a bachelor’s degree. I went to college for one semester in 2008 and then dropped out to join the Army. I haven’t been in a civilian school setting in a VERY long time, and so far it has been a complete culture shock.
+
+We recently had a writing assignment where we were all able to view and respond to each other’s work. The reading comprehension and writing skills of many of the students are abhorrent. I genuinely wonder how they finished high school. We were asked to link an article or video to our assignment to support what we were saying. Some students linked unrelated Instagram reels and YouTube videos. Most of the students didn’t even bother checking their spelling and grammar before posting. Some of the posts were just long run-on sentences.
+
+I’ve also noticed, on top of this, that students’ people skills are terrible. The professor will greet the class and no one says anything, even when the instructor is addressing them specifically. They’ve got their heads in their phones and headphones in DURING class.
+
+This is wild to me. Is it the iPad generation? Is it all the Zoom classes during the pandemic? Is it the fact that schools just started passing anyone with a pulse? Do these students even realize it’s a problem?
+
+I know I sound old as fuck, and I’m prepared to get lit up in the comments. This is just something I’ve noticed, and it’s really disappointing to see. From what I’ve read, this is happening across all universities… even the elite ones. ",https://www.reddit.com/r/college/comments/1qnfytt/are_students_dumber/
+college,How to study in a trimester system?,"My school employs the trimester system, so we have three terms in a single school year. However, I'm having a hard time ""savouring"" the subjects because of the pacing. I'm eating without chewing, so to speak.
+
+I don't have the time to really study and reflect on the topics because come the next meeting, we would've moved on and I would need to prepare for the next activity/lecture.
+
+It's come to the point where I am trying to study both the previous lecture and the next/current one, but since the pacing is too fast, it creates a backlog of topics I need to work on. One way to solve this might be speed reading/scanning, but because of these, I feel like everything I know about a concept is surface-level. I really want to go over the recommended readings and truly understand them, but man I'll be left behind.
+
+  
+It's also affected my mental health in a way. I always feel like I'm in a rush. It's go go go. Never really have the time to pause.
+
+Do you guys have any suggestions on how to manage a trimester workload? I might transfer to a semestral system, but the next entrance exam for the school I'm aiming for is in December this year. So yeah... I'm stuck here for a while.
+
+TIA",https://www.reddit.com/r/college/comments/1qlj7it/how_to_study_in_a_trimester_system/
+college,How common is screwing up the second semester/quarter after the very successful first one?,"Like, for example, due to being too arrogant, overconfident, and lazy simultaneously as a succeeding freshman? And how to get out of such a mindset that it's enough to spend 15-20% of your ""engine power"" and slack off too much in the meantime?",https://www.reddit.com/r/college/comments/1qjprzh/how_common_is_screwing_up_the_second/
+college,It wasn't easy but we made it….Seeing my graduation pictures brought back memories.,"I left college 3 years ago after studying banking and finance, along with two of my closest friends. However, I was the only one that bagged a first class degree.  
+  
+My friends Michael and Joanna were the best gifts college gave me, and I wouldn't trade them for the world, not then, not now. Michael was the most supportive person I had ever met in my life, he was hardworking, resilient, smart, kind, and he'd always push me to achieve my goals like his life depended on it.  
+  
+Let's not even talk about the excellence that comes with Joanna, she had this charisma that just drew people to her, everyone just wanted to be around her a lot and I really didn't bother, but after we spoke once in freshman year we grew really close before Michael came along with his samba shoes which made us think he was a spoiled rich brat but he really wasn't.  
+  
+Joanna sharpened me academically and morally. I had always wondered how her parents trained her to be so ""perfect"" if we could attribute that to a person.  
+  
+We were sitting for our final exams and we did the hardest studying we had ever done in our lives. From group study, to question and answer series, we stayed awake through the night on most days, we even prayed together, and we just knew that there was no way we weren't going to nail our exams.  
+  
+We finally wrote our last paper and we were so pumped that we were done with college finally, super excited to face the ""real world"" but even more eager to see our results and know the product of our labours.  
+  
+3 weeks later our results were out and I was the only one that had a first class, Michael and Joanna had a 2:1. I was skeptical about telling them my result because I could only have gotten a first class because of them.  
+  
+Nonetheless, I remember them coming over with a congratulatory gift for me from Alibaba before I even told them, I was shocked to see how happy they were for me. They had heard from people apparently before coming over.  
+  
+Indeed I was truly blessed with those two and seeing how well we all are doing now, I’m so impressed.",https://www.reddit.com/r/college/comments/1qgbw7w/it_wasnt_easy_but_we_made_itseeing_my_graduation/
+college,Note Taker job interview process?,"Hello!
+
+I have been out of college for some time now (I graduated a couple of years ago, took 2 gap years, and will be attending grad school in the fall). In the meantime, I got a phone interview for a Note Taker job at my local community college, where I will be writing/reading notes for students with disabilities and providing exam accommodations. I have only worked in healthcare settings related to physical therapy, so I'm unsure how to prepare for this interview. If anyone has any tips or sample interview questions, please let me know.
+
+It has also been about a year since I worked (had 2 knee surgeries and spent most of last year recovering), so my interview skills are a bit rusty, and I am nervous. Thank you!",https://www.reddit.com/r/college/comments/1qda87w/note_taker_job_interview_process/
+college,Nontraditional Age Students - What Actually Works (or Doesn't) at College,"Hiya,
+
+I’m interested in hearing from other nontraditional age students (particularly those in their 30s &amp; over) about their experiences navigating college life. I’m curious about what strategies actually help when you’re an older student and how they differ from the typical advice aimed at younger students.
+
+For example...what has worked well for you in terms of building good relationships with professors as an older student? How do you approach fitting in or making friends with younger classmates? Also, what have you found that definitely doesn’t work or might even backfire?
+
+I’d love to hear any relevant perspectives or anecdotes from older students. Thanks in advance for sharing 🙂",https://www.reddit.com/r/college/comments/1qd69h3/nontraditional_age_students_what_actually_works/
+college,How do I balance multiple STEM courses in a semester?,"Through my 1.5 years in college, I've been fortunate enough to only have to take a max of 2 STEM classes per semester. This semester, however, I'll have to take 5 STEM classes with two having all their exams on the same date. 
+
+How can I go about studying for exams and keeping up with my courses in general? I feel way out of my depth right now and any help would be much appreciated!",https://www.reddit.com/r/college/comments/1qaft7y/how_do_i_balance_multiple_stem_courses_in_a/
+college,Has classroom engagement always been so bad or is it a new phenomenon?,"I'm in my 2nd year of my business degree (accounting major), and something I've noticed across a lot of my classes is the sheer lack of classroom engagement from students. Hardly anyone asks any questions or answers any. 
+
+In one of my classes for example, there's roughly 40 students and basically only 3 of us including myself ask any questions and answer the profs questions.
+
+I'm not even a super outgoing person, but I honestly feel a little bad for my professor so I think that's why I've started to speak up more in class. Our professor is actually a nice guy, clearly has a passion for teaching and makes some good jokes, but the class, apart from just 3 of us, gives him nothing. It's a dry, dead and quiet class. And no it's not an Accounting Class, it's an Interpersonal skills class that is mandatory in the degree.
+
+Has College always been like this or is just my generation lol?",https://www.reddit.com/r/college/comments/1q8gwe2/has_classroom_engagement_always_been_so_bad_or_is/
+college,Dismissed from college program due to grading discrepancies — appeal possible?,"Looking for advice on process, I’m new here :) I’m a parent and I’m not trying to intervene - just trying to understand the process so I can support my kid in a healthy way.
+
+My daughter (19, first year, public city college) is in a program with strict progression rules: fail any class and you’re dismissed. She earned 3.7+ GPAs in four of five classes. The issue is one course with three components:
+
+	1.	Technical module — passing
+
+	2.	Attendance — she missed three days due to a documented major depressive episode (doctor’s note provided; likely ADA-related)
+
+	3.	Blog assignments — this appears to be the main problem
+
+For the blog portion, the instructor sent a screenshot showing:
+
+	•	One assignment ungraded
+
+	•	Two graded at 50% for being “late”
+
+However:
+
+\- The dates shown in the instructors grade book appear to be assignment dates, not due dates
+
+\- Slack messages show her submitting in the correct channel before actual deadlines (including the “missing” assignment
+
+\- The assignments appear to be complete, and there has been no feedback from the instructor to indicate a reason for the low grade, not as a comment in slack, a direct email or otherwise
+
+Correcting these discrepancies would result in a passing grade, even with attendance factored in.
+
+She emailed the instructor with documentation but received no response (this has been a pattern all term). He agreed to meet but stated the meeting will not affect her **grade or standing**. 
+
+She has since received a dismissal notice.
+
+Questions:
+
+	•	Are documented grading errors typically grounds for a formal appeal?
+
+	•	How are ADA-covered medical absences usually handled in attendance-based grading?
+
+	•	If the instructor won’t correct errors, what’s the appropriate escalation path (chair, dean, ombudsman, disability services)?
+
+	•	As a parent, how do I support without overstepping?
+
+She’ll handle meetings herself — I’m just trying to understand the system and options.
+
+Thanks in advance!",https://www.reddit.com/r/college/comments/1q809ww/dismissed_from_college_program_due_to_grading/
+college,Am I the common denominator why group projects almost always lead to me holding the bag,"I've been doing a bachelor's degree in software engineering for a few years now and am approaching the end of it (as in my next semester is most likely going to be my last and when I'll be writing my thesis).
+
+Throughout my studies, I've been involved in a variety of group projects in various subjects with different people each time. I'm also involved in a group project this semester in fact, we started out with five people in the group, me included.  
+The father died of one group member, so she left the course (which is okay).  
+Two of them left us waiting for MONTHS for their share of the work until I told the professors, at which point they also left our group.  
+And I just checked the git blame... I did 99.86% of the code of the project so far. Out of the two coders in our group. My team partner has an entire 3 lines of code in the project that are left that are from him.
+
+This seems to be a genuine trend, with just a few exceptions. Two semesters ago I was one of two people in a group project consisting of a total six members which also got torpedo'd after the professors realized what was happening, meaning that I had 12 less ECTS that semester than planned. And various other smaller projects throughout the years which caused my grades to tank, like one where my team members just didn't show up to the final presentation because they were busy eating paninis in the cafeteria instead of being there, causing all of our grades to go down as a result. Or that one where I did basically all of the assignments of the group on my own, except for a single one where I was busy and then got sick, so I asked them to do it without me... Only to see that we got an F for that assignment and taking a big hit to our (and especially my) grade because they had assumed the deadline was a week later, so they didn't do it.
+
+It's not lost on me that I am the common denominator here, as I seem to be a big enough idiot to let this happen each time, but I also don't wanna fail my classes, y'know? And people always seem so nice at the beginning of the semester so you don't expect something like this to happen *again*, so you let it go on for longer than you probably should until it's basically almost too late, and once you finally do go to the professor you make yourself *really* popular once your team members put 2 and 2 together, since it's not exactly rocket science to figure out who was the snitch even if the professor won't name names...
+
+What the hell am I even supposed to be doing here, in case I'll continue studying with a master's degree? I don't wanna claim that I would've graduated cum laude or anything like that, but the biggest reason why my grade average ain't doing so hot is because of all those stupid group projects.  
+I genuinely hope that something like this ain't gonna happen in the workforce once I actually do get to design software for a living.",https://www.reddit.com/r/college/comments/1q6x5kd/am_i_the_common_denominator_why_group_projects/
+college,Adjusting to college is weird,"My first year at college ended on last december and I still feel kinda weird about it, A year before I was in highschool with my class, and now im all caught up with assignments, new teachers every semester and the groups, its all a stressing but not too much, I guess its kinda crazy to me how we can adapt to such a sudden change in our routine so easily, or at least thats what I think, dont get me wrong, it was a great year honestly, I met so many new cool people, and experienced so many new things, I guess this is the way life is, just constantly moving on.",https://www.reddit.com/r/college/comments/1q4oknq/adjusting_to_college_is_weird/
+college,Why the Bad Rep: University of Phoenix,"I don’t understand how this college is considered a degree mill when students have to attend for the same number of years as traditional colleges. You’re required to complete coursework, including essays and assignments, and the program is not easy. I’m going on three years with this school and next year I graduate with my bachelors. 
+
+Earning a degree still takes time, effort, and academic work. So I guess I just want to understand where the bad rep comes from? What is the deal with people when it comes to this school? ",https://www.reddit.com/r/college/comments/1q4lhj8/why_the_bad_rep_university_of_phoenix/
+college,Is scheduling a trip the day after classes end risky?,"Hello!
+
+My family is planning to take me on a graduation trip the day after classes end this upcoming spring semester. I'm taking all online classes at my local community college. We would like to fly out the day after classes end. On the college's website they have a disclaimer saying that the schedule could change due to weather, emergencies, etc. It would really suck to have to do work on my graduation trip should any school dates get pushed back. Do you guys think scheduling a trip the day after classes end is risky?
+
+  
+EDIT: The trip would be planned the day after the final exam period ends.",https://www.reddit.com/r/college/comments/1q475pr/is_scheduling_a_trip_the_day_after_classes_end/
+college,Feeling lost with my neuroscience degree (3rd year),"For some background, I studied art for one year at an art school before transferring to my current institution to study neuroscience. I was only moderately passionate about art before hand and would procrastinate on assignments a lot. I switched colleges because I wasn't really certain that I wanted to do art/job prospects and now I miss art school so badly. I went from art to psychology to neuroscience and I am doing pretty well in school I have a lot of research experience, am in clubs, and have a great GPA but I feel so wrong. I don't feel like I'm living. I miss the art school culture.
+
+I feel like I'm trying to shove myself into the scientist box and it's suffocating. People are super nice and I have a lot of scientist friends and I have read science books, newsletters, joined clubs, but it all feels like a chore and I don't know what to do. I am not financially independent (my parents heavily fund me) so I do not want my degree to go to waste, I don't want to waste my parents hard earned money. The plan I am telling my parents is to go to grad school but I have been in a decent number of labs and find it mostly a snooze.
+
+I am just really scared. I cannot fathom doing this for the rest of my life. I cannot miss out on the art scene. I can't not make art. But I fear that trying to do well in my neuro degree has me incredibly drained and I don't have energy to feel creative. I enjoy drawing and making things in my free time still but it's never enough. I just wish I chose graphic design or architecture or something somewhat related. But neuroscience and art are so far apart (also neuroarts seems kind of too contained, I would like to do fine art).
+
+Advice appreciated!!
+
+tdlr: stuck in neuro degree. don't want to do neuro for a job",https://www.reddit.com/r/college/comments/1q0c9jx/feeling_lost_with_my_neuroscience_degree_3rd_year/
+college,My professor has not submitted most grades,"My professor has only submitted grades on the 6 assignments weve had throughout the semester. And all of them were graded over a month late each. Neither of our exams were submitted and none of our quizzes were submitted. Not even attendance and participation grades were submitted.
+
+The submission deadline was the 15th.
+
+Personally I'm happy with it, as i wouldve failed if everything else would have been submitted, but i escaped with  a C+ due to this. It even says that grades were finalized on my unofficial transcript in the college portal.
+
+I don't know if this is the same for my classmates as I never talked to any of them.
+
+My professor is retired and works part time and was only teaching the class to get out of the house.
+
+I just find the whole thing mindblowing and was curious if anybody knew how a college could possibly have let this happen.
+
+
+*Edited for mispellings",https://www.reddit.com/r/college/comments/1pv3the/my_professor_has_not_submitted_most_grades/
+UniUK,Looking for UK university students (any level) to complete my survey!,"I am looking UK university students to complete three questionnaires for my undergraduate Forensic Psychology dissertation, a study investigating susceptibility to county lines recruitment tactics
+
+It should take approximately 5 mins.
+
+* ﻿﻿You will be asked to provide your age, gender and level of study. Your identity will remain anonymous. 
+* ﻿﻿Participants must be 18+ 
+* ﻿﻿Participants must be enrolled onto a university course in the UK 
+* ﻿﻿You will respond to two questionnaires 
+* ﻿﻿Then you will read 6 scenarios depicting recruitment tactics and you will be asked to rate how likely you would engage 
+* ﻿﻿Participation will take approximately 10 minutes 
+* ﻿﻿The study will take place online 
+
+WARNING This study involves scenarios relating to recruitment tactics used by gangs, please carefully consider your decision to participate in this study.
+
+If you would like to know more, please contact the researcher:
+
+Sapphia Gaussen-Bryant on [s4308914@glos.ac.uk](mailto:s4308914@glos.ac.uk) so you can be provided an information sheet.
+
+This research has been approved by the Psychological Sciences Research Ethics Panel
+
+LINK TO STUDY - [https://nimble.li/59va7wv9](https://nimble.li/59va7wv9)
+
+
+
+
+
+
+
+**Title of research project:** Understanding the relationship between susceptibility to county line recruitment tactics, education level, materialism, and financial well-being
+
+ 
+
+**What is this project and who is the researcher?**
+
+
+
+This research is conducted as part of an undergraduate dissertation towards a bachelor’s degree in forensic psychology at the University of Gloucestershire. The research examines susceptibility to county lines recruitment tactics amongst university student populations and the relationship between materialism, financial instability, and susceptibility. 
+
+ 
+
+**What am I expected to do?**
+
+ 
+
+**WARNING This study involves scenarios relating to recruitment tactics used by gangs, please carefully consider your decision to participate in this study.**
+
+ 
+
+You are expected to answer the level of study you are currently undertaking and have attained, and to respond to two questionnaires measuring materialistic values (9 questions) and financial wellbeing (8 questions). There are 6 scenarios related to county-line recruitment tactics.  The study should take 10-15 minutes.
+
+ 
+
+**Do I have to take part?**
+
+ 
+
+Participation in this research is voluntary and you have the right to withdraw at any time during your participation, including up to two weeks after your participation by emailing [*s4308914@glos.ac.uk*](mailto:s4308914@glos.ac.uk) with your unique identifier or pseudonym.
+
+You have the right to withdraw at any time by simply not completing any question or task that you do not feel comfortable completing or by completing stopping your participation.   
+
+ 
+
+**Will I be identified in the project?**
+
+ 
+
+You will be assigned a unique identifier to prevent personal details from being linked directly with your data. Your anonymised data will be combined with that of all participants in the study and this dataset will be available to the dissertation supervisor and the marking team.
+
+ 
+
+**What are the benefits of taking part?**
+
+
+
+There are no immediate benefits of taking part in this study. However, participating in this research will contributing to knowledge of susceptibility to county line recruitment tactics.
+
+ 
+
+**What are the risks of taking part?**
+
+ 
+
+While every effort is made to limit research-related risks, time should be taken to consider the purpose of the research and how your participation may impact you. For example, the topic may be of a sensitive nature so you may feel some negative feelings as result of your participation. A full debrief will be provided following participation, with the contact details of support services should you wish to speak to someone about any ill-effects felt as a result of your experience. Additionally, you can stop participating at any time.
+
+ 
+
+**What do I need to do next?**
+
+ 
+
+Click the link to complete the consent form and participate in the study.
+
+ 
+
+**Will my data be kept secure?**
+
+ 
+
+All data will be kept securely in line with Data Protection legislation (digital information will be stored in a password-protected folder). You will be assigned a unique identifier to prevent personal details from being linked directly with your data. Your anonymised data will be combined with that of all participants in the study and this dataset will be available to the dissertation supervisor and the marking team. All data collected from you will be destroyed after the exam board has met, or in line with journal guidelines if the research is published in an academic journal.
+
+
+
+To read more about the university privacy policy for research participants please follow this link: [https://www.glos.ac.uk/docs/download/Privacy-notices/Research-Participants-Privacy-Notice.pdf](https://www.glos.ac.uk/docs/download/Privacy-notices/Research-Participants-Privacy-Notice.pdf).
+
+
+
+To read more about the university privacy policy for research participants please follow this link: [https://www.glos.ac.uk/docs/download/Privacy-notices/Research-Participants-Privacy-Notice.pdf](https://www.glos.ac.uk/docs/download/Privacy-notices/Research-Participants-Privacy-Notice.pdf).
+
+ 
+
+**What if I have questions?**
+
+ 
+
+If you have any questions about the research, please contact the researcher, *Sapphia Gaussen-Bryant at:* [*S4308914@glos.ac.uk*](mailto:S4308914@glos.ac.uk)*.*
+
+
+
+If you have any concerns about the conduct of the research, please contact my research supervisor *Dr Laura Castillo-Eito* at : [*lcastilloeito@glos.ac.uk*](mailto:lcastilloeito@glos.ac.uk)
+
+
+
+If you wish to discuss the research with an independent party, please contact the chair of the research ethics panel, *Dr Martine Deighan at:* [mdeighan@glos.ac.uk](mailto:mdeighan@glos.ac.uk).
+
+
+
+Kind regards,
+
+Sapphia Gaussen-Bryant
+
+[s4308914@glos.ac.uk](mailto:s4308914@glos.ac.uk)
+
+University of Gloucestershire
+
+
+
+***You are advised to keep a copy of this information sheet for your records. This research project has been approved by the Psychological Sciences Research Ethics Panel***",https://www.reddit.com/r/UniUK/comments/1qp7vi4/looking_for_uk_university_students_any_level_to/
+UniUK,I'm in my final 3-4 months of uni before I graduate and I'm seriously mentally burnt out,"Hi all,
+
+I honestly don't know what I'm hoping to get out of this post, maybe some sympathy from strangers online since I don't think I can be helped at this point. As the title says, I believe I am majorly academically burnt out, and I've only got about 4 months left of assignments before I graduate.
+
+For some context I am doing a 3 year degree but because of my ADHD and other personal issues, I've had to retake 2 years. So this is my 5th year and I really really want to finish this July so I can feel a sigh of relief and move on to the next chapter. I retook 2nd year, and I'm now retaking 3rd year. I am also working to provide for myself since I didn't get entitled to student finance this year, so I'm having to work to pay rent and bills. I am also burnt out from working my jobs. All of my friends graduated last summer including my girlfriend as I met her at uni, so I am all alone in my uni town with basically no social life anymore. Just thinking about those good times makes me emotional. My girlfriend makes the effort to come to see me every few weeks but she moved back in with her parents 3h away and has a job now. I drive up too every once in a while when I have the money and can spare the time. 
+
+It's kind of a double edged sword, as an ADHDer (possibly AuDHD too) I've had an amazing time at uni in terms of developing myself, meeting new people, getting away from a toxic home too (I moved 6h away from home to come to uni). But academically it has been a disaster. Countless retakes, countless mental breakdowns, feeling inadequate, feeling not smart enough. I can't even think critically anymore, I'm trying to do my dissertation, I know exactly what I need to write, but words aren't coming out and I feel like a zombie most of the time. Social media and brainrot certainly isn't helping either. 
+
+I guess I'm hoping for some similar stories and relating to one another so I don't feel I'm alone in this. Currently I'm depressed because I'm trying to get this form signed off from my dissertation module lead but he's being a pedantic numbskull and keeps getting me to change this and change that. Trust me it's more ridiculous than I'm making it sound. Its been 2 months of back and forth edits and I am nearly at my limit. This kind of bureaucracy led me to quit last year because I lost motivation for this stuff. Now I decided to finish it this year but its happening again. This feels hopeless.
+
+Thanks for reading!",https://www.reddit.com/r/UniUK/comments/1qoxxbr/im_in_my_final_34_months_of_uni_before_i_graduate/
+UniUK,Worried about graduating with a lower class,"I sat an exam that I completely flunked and will likely lower my average (I had been working at a solid 2:1 throughout my course) and it is not under any relevant grounds for an appeal or re-mark since I still passed. Let's just say it was very very close to a 40. I completed 4 modules in the last semester and was really confident in this one and thought I would score the highest but it is the first result I have gotten back and I am just so worried that this will put me in the lower degree classification come graduation. In this case, I have no idea how the other two will turn out since I thought I did worse on those ones.
+
+I still have 3 more modules (this semester), plus my dissertation which of course I plan on working hard for but I am just so worried that I will not make the grade requirement of a 2:1 for my Master's program which I hold a conditional offer for. It just feels really demoralising knowing I worked hard, didn't use AI, got generic feedback on what I did wrong and with no way to make up for this fluke - in comparison to all my grades across my three years I had not dipped below a 60/2:1 except maybe once.",https://www.reddit.com/r/UniUK/comments/1qownuv/worried_about_graduating_with_a_lower_class/
+UniUK,Dream uni vs uni that offers scholarships (postgraduate),"i think i should give you a brief overview of myself first. i graduated with a bachelor’s degree in sociology from a uni in southeast asia. my undergraduate independent study focused on the private tutoring policies and how they are related to university entrance examinations for high school students.
+
+after graduation, i worked as a teaching assistant in social studies for high school students at a demonstration school. i also worked as a research assistant doing fieldwork with my prof. in demography research related to public health policy and that made the total of my work experience is around one year.
+
+recently, i applied to universities in the UK and received offers from the university of edinburgh in comparative pub-policy and uom in research methods with education.
+
+the main problem I face is choosing between these two universities. edinburgh is my dream university. i am very interested in its policy-related courses, and i also like the city and its atmosphere. i prefer a city that is not too large, and i like places near the sea, which makes edinburgh suitable for me. however, the programme i applied for does not receive any offer from uni scholarships to apply.
+
+on the other hand, the programme at uom is quite suitable for my academic background. it matches my research experience in both quantitative and qualitative methods. importantly, uom also offers scholarships that I am able to apply for. however, i personally do not like the overall vibe of the city as much as edinburgh. the next problem is the tuition fee at edinburgh is higher than uom and that made my family supports the idea that i should study at uom. btw, my family is able to support my study at edinburgh. however, because there is a scholarship available at uom, part of me also wants to reduce the financial burden on my family as well.
+
+my long-term goal is to return to work in research and public policy in my country, especially in the field of education policy. nowadays, i am working as a freelance researcher and taking part in small research projects with senior colleagues. one of these projects focuses on the history of public libraries in my country and their role as learning spaces for students in public areas and it really inspired me to do my dissertation relate to education policy and public library.
+
+this is my first post here. i would be very grateful for any advice or suggestions from people who have had similar experiences or who would like to share their opinions about which uni you would choose if you were me. recommendations on the different aspects of the curriculum or the different atmospheres of both universities would also be appreciated. i don't know who to ask for advice. most of my advisors graduated from universities in usa, and those who studied in uk didn't studied either of these two universities. thank you very much. ;-; ",https://www.reddit.com/r/UniUK/comments/1qotu5y/dream_uni_vs_uni_that_offers_scholarships/
+UniUK,Does anybody else have a friend who stresses all the time?,"It’s kind of funny tbh cuz she stresses about the small things but not the big things like the assignments she has to do but keeps putting it off. 
+
+Like tomorrow we have a lecture where we were supposed to write up answers from a text but I didn’t do it and neither did she. and now she’s stressed out cuz she thinks you HAD to do it and something bad is going to happen since she didn’t do it now? Or she’s stressed out that her paragraphs are too long? 
+
+Just silly stuff really. Because the broader picture for most people is being stressed out about their assignments that are due in and not silly things like that. 
+
+I wish she would calm down. ",https://www.reddit.com/r/UniUK/comments/1qoru7s/does_anybody_else_have_a_friend_who_stresses_all/
+UniUK,What is university life like in Scotland?,"Hi! I’m writing a story set in Scotland and I want it to feel as realistic as possible.
+
+I’d love to hear from young people aged 18–25 about everyday life there.
+
+
+
+For example: what are schools or universities like, what areas or neighborhoods do you spend free time in, favorite cafés or parks, and how do you experience the weather and city in general?
+
+
+
+Any details are really appreciated. Thanks so much!",https://www.reddit.com/r/UniUK/comments/1qoo3xb/what_is_university_life_like_in_scotland/
+UniUK,Thinking about dropping out of Engineering :(,Good evening. Just received my semester 1 result and it was horrific (passed in Core Engineering but got less than 30% in Maths exam). Second semester is more horrible as the maths gets so much harder (calc 2). My university needs 50% in average to progress to year 2. Right now I am in depression and already thinking about switching career. I am thinking either straight to employment or start a new degree in creative field. What should I do ? Thank you ,https://www.reddit.com/r/UniUK/comments/1qok138/thinking_about_dropping_out_of_engineering/
+UniUK,How do you revise? (STEM),"Just got my January exams back and it's not looking good (Chemistry). I would say I did try pretty hard for these. 
+
+How do you guys revise? I normally make flashcards for things I have to memorise and then just do practice questions. ",https://www.reddit.com/r/UniUK/comments/1qoj2bg/how_do_you_revise_stem/
+UniUK,Why do I study for hours and still forget everything in exams?,"I study for hours but still forget everything in exams.
+
+I recently learned about **active recall** — closing notes and forcing yourself to remember instead of rereading/highlighting.
+
+People say it makes exams feel easier, but I’m not sure if it actually works in real life.
+
+Has anyone here tried it and seen real results?
+
+Here's the video that I watched. [https://youtu.be/2F3LqFdIvtE](https://youtu.be/2F3LqFdIvtE)
+
+Would love honest opinions before I switch my whole study routine.",https://www.reddit.com/r/UniUK/comments/1qoi5bq/why_do_i_study_for_hours_and_still_forget/
+UniUK,Guys who knows which ai detectors colleges use?,"This year my college profs started checking EVERY single paper for plag and AI use so it seems like the era of ai gen essays is over 😭 I’m not giving up though and still test diffrent ai tools to help with writing. The crucial final step is now ensuring my paper is human written (or at least has a low ai and is plag free)  
+  
+The main issue is that whenever I run my text through online detectors I get wildly different results! Wtf?? Tools like Gptzero, Scribbr or Domyessay all provide conflicting feedback. Some even flag my own writing as partially ai generated 🤡 These checkers are free so mb they aren’t accurate enough? would a paid service be better?  
+  
+Anyway. My key question is what ai detector do college admissions use. I think using those same checkers would be the most reliable way to ensure my work meets their standards.",https://www.reddit.com/r/UniUK/comments/1qofkhj/guys_who_knows_which_ai_detectors_colleges_use/
+UniUK,Best Time for Master’s Applications?,"Hey guys,
+
+Thinking to do an MSc at Bristol. Only problem is that the course will be quite competitive, so the uni have said the earlier the application the better. The only problem is that my transcript thus far doesn’t seem to reflect a convincing 2:1 (because reasons). 
+
+Though I should be getting a first in my final year, this won’t show on my transcript until the exam board assesses it all in June, which I assume will be much too late to apply? Is it possible to use unconfirmed marks on your application? Is there any way around this time lag?
+
+Thanks everyone!",https://www.reddit.com/r/UniUK/comments/1qodc2p/best_time_for_masters_applications/
+UniUK,I'm in for a humiliation. Don't be like me,So for a variety of lame excuses i left preparing for a presentation to the very last second. I didn't go to any of the lectures either so I only have a super vague idea of what its about. The work I have produced is frankly complete shit. Super embarrassing and definitely not university level. I genuinely think this is the first assignment I will fail.,https://www.reddit.com/r/UniUK/comments/1qocxdf/im_in_for_a_humiliation_dont_be_like_me/
+AskAcademia,Faculty phone interview tips,"Hi all,
+
+I just got invited to the first round interview for a faculty position. Not sure why they are still using phone interview, rather than virtual. My first round interview experience has always been Zoom so this is my first time doing a phone interview!
+
+Would love to know any insights on phone interview. In my previous Zoom interviews, I tend to be quite conversational, also I used examples and storytelling very often. So long sentences are more often used. Is this still applicable to phone interview or short sentences, less storytelling, concise answer is preferable?
+
+Any other suggestions is welcomed and appreciated!",https://www.reddit.com/r/AskAcademia/comments/1qotlr1/faculty_phone_interview_tips/
+AskAcademia,Can anyone advise me on how to structure my research paper?,"Hello! I hope I’m in the right sub.
+
+I come for a social sciences background where I wrote a research paper for almost every course of my bachelors. It followed a base structure of:
+
+\- Intro
+
+\- Background
+
+\- Research Quetions
+
+\- Lit Review
+
+\- Methodology (which includes making my questionnaire / interviews)
+
+\- Analysis of findings
+
+Years later I am now doing my masters degree in Web Design which is a step away from my background. Most of my courses have all been practical - building website - design - code etc. Now, we have reached the final project and I was expecting it to be a full website design but instead it’s a research paper. I’m having major trouble understanding what they are asking and the professor isn’t helping.
+
+Project Deliverables:
+
+\- Research Project Report (6,500 words)
+
+\- Any code or software you have produced
+
+\- It also says “Projects are assessed in terms of a number of basic and other criteria. Both the software and Report will be used for assessment.”
+
+Now, I have never done a project that required both the research paper and code because in the past my research was based on questionnaires or interviews. Could anyone provide a guide or example of how code/software could be included in the research paper? For example editing the breakdown I provided above? I tried doing research but I’m not finding the exact kind of explanation that I need.  I also tried asking the professor over and over to break it down for me and they just got frustrated and told me to do a normal research paper :/",https://www.reddit.com/r/AskAcademia/comments/1qokf2y/can_anyone_advise_me_on_how_to_structure_my/
+AskAcademia,Working in Dutch academia as international academics,"Hi all, I'm a mid-career academic in the US (tenured assoc professor) contemplating about leaving due to the current political climate and lack of academic freedom. The Netherlands has some funds for recruiting US-based academics so it could be a nice move. But I have some reservations about the lack of diversity at the Dutch university that I'm eyeing, the budget cuts in the Dutch higher ed and the subsequent job insecurity, the reductions in courses taught in English, as well as the rise of right wing politics in Europe. 
+
+So I'm curious to hear about your experience as an international academic in the Netherlands, especially if you are a woman and/or a person of color (I'm an Asian woman). For example: do you feel equally and fairly treated? Do you feel you have the same career opportunities as your Dutch colleagues? Are you able to work out the Dutch academia's hidden curriculum (i.e., unexplained/unwritten rules or norms that you were unfamiliar or not taught because you're an outsider). Are there any significant barriers that you faced in the Dutch academia? 
+
+If you have worked elsewhere outside the NL, how does it compared to your experience in the NL?
+
+Thanks for any input!",https://www.reddit.com/r/AskAcademia/comments/1qo1ugc/working_in_dutch_academia_as_international/
+AskAcademia,Essential skills to learn for a biotech PhD student looking to improve my job prospects,"Hello!
+
+I'm thinking ahead to the inevitable job hunt. I am looking for ideas or suggestions for skills or proficiencies to learn (whether that be in or out of the lab) that would help me land a job in the increasingly competitive job searching mission.
+
+My field of interest and focus is synthetic biology/molecular biology/industrial biotech and Iwould be looking for either industry roles or possibly postdoc positions.
+
+I'm looking for if there's any specific software to learn or lab techniques which are considered 'essential' or 'highly desirable' for most biotech roles.
+
+Ideas I've currently had:
+
+\- Coding for data analysis (i.e. Python) - I've got a small bit of experience in R but I've heard Python is more versatile
+
+\- High throughput screening (for example using robotics platforms)
+
+\- DoE
+
+\- Enzyme expression/purification - I haven't done any purification and could decide to do this but not sure how common of a skill it is
+
+\- Any other essential bioinformatics softwares? (For context I'm already familiar with ones like Benchling/SnapGene/Geneious, use GraphPad for most data analysis etc)
+
+\- Specialist note taking or administrative softwares such as Obsidian
+
+Any others ideas would be much appreciated!",https://www.reddit.com/r/AskAcademia/comments/1qnvfaw/essential_skills_to_learn_for_a_biotech_phd/
+AskAcademia,Failed my second qualifying exam,I was told I need to make significant revisions on my second qualifying exam and I’m now worried I’m going to fail out of my program. any words of encouragement? am I going to fail?,https://www.reddit.com/r/AskAcademia/comments/1qnrwhn/failed_my_second_qualifying_exam/
+AskAcademia,"About to start my master's thesis and feeling completely lost (in life generally, I guess)","I don't feel like I have any sort of clear direction in any aspect of life and just spend my life getting by with little effort. My studies/career path perfectly reflects that and now I'm at a point where my circumstances are changing and I wonder how to turn it around.
+
+I'm over 30 years old and just about to start my master's thesis. I've spent my 20s traveling and enjoying life while getting by on freelance work and doing a half-arsed bachelor's degree in physics because, well, a degree is a safe bet to have and I'm decent at maths and, if I have to study, then I might as well pick something meaningful. I took a break after my bachelors degree until I came to a point where I didn't have much else to do and, well, working full time kinda sucks so might as well do the masters. I never attended courses, I copied the homework and the only time I actually studied was the 2 weeks prior to an exam. Needless to say, I don't know much about physics, which was fine by me because I didn't think I'd need it for whatever job I'll get afterwards.
+
+Now, the last half a year changed my circumstances dramatically. My dad passed away and we're left with a bunch of debt and a family house to maintain and I'm the only one with the potential to carry us financially. On top of that, I might want to build my own family in the next few years. Suddenly, it's no longer about ""just me"" and ""getting by"" but actually setting myself up financially in a responsible, long-term manner.
+
+At the same time, when I'm talking to my friends about their experiences in their jobs (they've all long overtaken me, finished their degrees in maths, engineering, IT, etc. and started working) it sounds as though times have changed. When I started my bachelors, people told me I could do just about any job with a physics degree and would always be in high demand. And I was always so confident that I can learn and perform well at just about anything and I'd surely convince any interviewer of my quality. But what they're reporting now is that they're turning down a lot of qualified applicants if they don't have any specific skill or experience related to the position. Companies are not readily willing to invest time and money to train you when there are plenty of hyper-motivated 25 year olds with an immaculate CV and internship experience.
+
+So here I am. High potential, zero knowledge. Still not motivated for physics, but determined to get it over with and at least get paid well until I know better what I want to do. To start with, I suppose I should at least aim for a thesis topic that is of interest to employees. Do you have any advice?
+
+PS: I'm considering contacting some professors openly about my priorities, stating that due to a change in my circumstances I'm looking to get my thesis done asap and ideally in a paid position. Would they appreciate the honesty or is that a bad idea?",https://www.reddit.com/r/AskAcademia/comments/1qnjdun/about_to_start_my_masters_thesis_and_feeling/
+AskAcademia,"Is it considered unethical (or cheating) to use LLMs like Gemini for heavy data analysis (e.g., FFT)?","Hi everyone,
+
+I’m currently working on a research project and have a dataset that requires some signal processing, specifically Fast Fourier Transform (FFT) analysis.
+
+I know how to code the basics, but I've found that Gemini is incredibly fast at writing the scripts, performing the actual analysis if I upload the dataset, and helping interpret the plots.
+
+My question is: Where is the ethical line here?
+
+* Is it okay to let the AI handle the ""grunt work"" of the math/coding as long as I understand the output?
+* Does this count as ""generating results"" artificially?
+* If I'm writing a paper/thesis, do I need to disclose that the analysis pipeline was built or executed by AI?
+
+I want to be efficient, but I don't want to compromise the integrity of my work. Has anyone else navigated this in a formal academic setting?
+
+Thanks!",https://www.reddit.com/r/AskAcademia/comments/1qlw0ox/is_it_considered_unethical_or_cheating_to_use/
+AskAcademia,Disrespectful postdoc or am I reading too much into this?,"I am a new group leader and one of my former work colleague who is also an acquaintance has coincidentally joined my department in a neighbouring office as a postdoc. He knows about some of the insecurities and difficulties I have had with my new institute and some colleagues when I joined as I had talked about it as I was having a difficult time. He has been known to gossip and I regret having shared my thoughts with him, but I could not have imagined this situation where he ended up working in my department so close by. He hangs out with my students and my postdoc and I found his presence challenging given his knowledge of my issues, but have kept it professional.
+
+The difficult issues I had were of power play and tensions that were also with my former colleagues PI who’s a senior professor. Recent times there has also been loud outbursts about some of our differences in the office corridors and people get the sense something isn’t right.
+
+I keep the mindset - new workplace adaptation takes time and one has to just get on with it. My postdoc’s attitude over time has changed compared to our interactions before my former colleague started. She has more resistance to things I suggest and our conversations are less free. She talks often with the senior professor for example in the corridors and often about how things are with the projects etc. I hear as it’s within earshot but she doesn’t give me such updates and our meetings are more - things are under control and I’ll reach out if I need help and annoyance when I ask check-in with specific questions which she answers when I ask, but growing displeasure with each question and lets wrap it up attitude.
+
+Recently the senior professor and I were having a general small talk (which given the tensions is not often) in the corridor and my postdoc and former colleague were also present and by chance I caught my postdoc rolling her eyes to him or maybe it was each other.
+
+It feels petty to think so much about this, but am not sure if it’s something I should to pay attention to  and not let it escalate?
+
+\-Is this disrespectful behaviour?
+
+\-Should I not pay attention to it as it’s just possible small time office gossips?
+
+Would be helpful to hear some thoughts from you all. Is there something I can do differently?
+
+Thanks in advance!",https://www.reddit.com/r/AskAcademia/comments/1qlpx4q/disrespectful_postdoc_or_am_i_reading_too_much/
+AskAcademia,"If I assist a professor in plagiarizing his student's work, will I become an accomplice?","To preface, I am in Southeast Asia. My current CompSci undergraduate program is in collaboration with an US university (this will comes in handy later on.)
+
+My university (the non-US one) has a strict attendance policy - 3 absences and you automatically fail. The thing is, professors bypass this all the time, and only some professors enforce the policy. In my experience previously, none of them ask anything for it and just do it automatically to the whole class.
+
+However, for this subject that I just finished the final exam for, the professor rounded the students who missed more than 3 lessons and told them to contact him for some extra work or he would give us 0 on our group projects. Although I have never encountered a professor who ask that before, I hit him up anyway because university processes in my country is chaotic enough that it's unclear if that was the standard procedure and all the professors before him just spared us, or if this was an anomaly.
+
+Anyway, the work is turning one of his student's thesis into a research paper in English. The thesis is 53 pages - definitely unsuitable for makeup work. Also, it is exploiting his student, whether by stealing, plagiarizing, piggybacking or all 3.
+
+I plan to report this man to the US school (since I'm unsure my school will do anything about it, ghost authoring is rampant and enabled in my country). However, there are a few problems.
+
+First, the class he taught is from my school, not the US one, but the US one accepts it as credit and I am considered both a student from my school and the US school. So I'm unsure if the US school can do anything.
+
+Second, this is my last semester before graduating. If I do the work shoddily with AI so that I can graduate in peace then there is a chance that this professor will exploit me until the work is satisfactory. Plus, once I report after graduating, won't it come out anyway that I violated my school's attendance policy and shouldn't have been passed to begin with?
+
+I'm unsure of what's the best step to take here. I already collected proof, but if the US school can't do anything then I will waste a lot of time waiting to graduate since the courses offered by the program is limited. I will also have to face the professor again as 1 professor teaches 1 subject for the entire program. But if I give in, I may get exploited even more while being labeled an accomplice at the same time.
+
+Edit: I just remember that this professor's class groom students to convert his student's thesis into international papers. Yes he is one of those prestigious professor that ""farms"" publications. We do study stuff related to the course, but the majority of the time is dedicated to ""translating"" past students' thesis in my language to English papers. I don't think the US school wants to accept a course that is basically a ghost authoring mill.  ",https://www.reddit.com/r/AskAcademia/comments/1qloakl/if_i_assist_a_professor_in_plagiarizing_his/
+AskAcademia,Writing a Student Success Statement for a Library/Archives Position?,"I am in my final semester of my master's of library and information science (MLIS) program and starting to apply for full-time jobs. I'm particularly looking for roles as a special collections librarian at a university. I just came across a position description that I am qualified for, but it requires a ""Student Success Statement,"" which I gather is essentially a statement about your teaching philosophy and maybe some examples of how you've helped students. 
+
+  
+The problem is that I really don't have any experience teaching or helping students. I've had a few library/archives positions but never at a university, and I've never been a TA or anything. To be clear, the job description does not suggest that I would need to teach a course or require any teaching or higher ed experience, just the standard programming/reference/outreach stuff that you would expect from a higher ed library position.
+
+Do you have any suggestions for writing this sort of teaching statement for someone who is totally unfamiliar with the medium and doesn't really have any experience to draw on? I was thinking I'd just draw on patron interactions from previous roles, but I'm not sure if there's something more specific to the student experience that they're looking for from this type of thing.
+
+  
+Thanks!",https://www.reddit.com/r/AskAcademia/comments/1qlkl8r/writing_a_student_success_statement_for_a/
+AskAcademia,"Teaching Philosophy- Cover Letter, or Teaching Effectiveness?","Hello,
+
+Running a burner account, since there are enough details included that somebody who knows me could recognize me.
+
+I'm a recent PHD grad in mechanical engineering. For years I have had professorship at an R2 or an undergraduate institution as an end goal, and with my postdoc plans in DOGE-colored flames, I figured I would take the leap and apply to lecturer pools.
+
+This is specifically in regard to a part-time lecturer pool for Mechanical Engineering at a state university, but similar schools ask for similar documents. Among the required documents are a ""Letter of Interest or Cover Letter explaining expertise and what courses you are competent to teach and/or interested in teaching"", as well as a ""Documentation of teaching effectiveness (if available)"" and an ""Inclusive Excellence Statement""
+
+My question is a matter of separation, and redundancy. I leaned heavily into pedagogy during my PHD. I did a ton of TA'ing- writing guest lectures, making discussion section example problems and solutions, mentoring students through the iteration process for senior projects, etc. I developed and taught a Summer robotics program we offer to high school students, which was highly successful. I even completed a fellowship in pedagogy, with the capstone of creating a workshop to teach new graduate students how to be pedagogically effective, DEI-informed teaching assistants. I've been published in the American Society of Engineering Education, a study which caused a major shift in my pedagogical practice.
+
+I'm not sure how to *separate* all of this. Should the cover letter strictly discuss the classes I have taught which are similar to (or articulate with) classes at the school where I am applying, with all the pedagogical development shifted to the document of teaching effectiveness? Or should the pedagogical content fit into the cover letter as evidence of 'expertise,' with the documentation of teaching effectiveness limited to course evals, the teaching observations that were required for the fellowship, etc?
+
+
+Plus- I'm worried about redundancy between Cover Letter, Documentation of Teaching Effectiveness, and the inclusive excellence statement. I co-authored a study, which pushed me to pursue a teaching fellowship so I could design effective courses, which inspired me to create a workshop to foster classroom accessibility... I'm just not sure how to avoid redundancy, without leaving big holes in the stories I am trying to tell.
+
+Thank you for your time and advice,
+
+A hopeful lecturer-to-be",https://www.reddit.com/r/AskAcademia/comments/1qkwbd4/teaching_philosophy_cover_letter_or_teaching/
+AskAcademia,"I got a PhD, but I think I’m a terrible scholar","Hello everyone,  
+I’ll try to be concise in explaining my situation, on which I’d like some advice.
+
+About two months ago I completed my four-year PhD with excellent results. I defended my thesis, which was evaluated as excellent with honors. Despite this, I feel completely drained. I should clarify that I have already been in therapy with a psychoanalyst for a year, so I am not here seeking psychological support, but simply an external perspective.
+
+When I started my PhD, everything happened very quickly. I was about to finish my master’s degree and had not planned to continue with an academic career until my thesis supervisor considered me an excellent candidate for this new academic institution that was being established. So, just one month after graduating, I found myself starting this path.
+
+Throughout my high school and university career I have always been a good student, in the sense that I always tried to honor my responsibilities to the best of my abilities, but if I am honest with myself, I have always been a terrible scholar. I don’t really like reading. On the contrary, reading is an activity that causes me a lot of stress. I’m slow, I don’t remember about 80% of what I read and before I start studying I always go through a phase of paralysis. The same happens with writing. I’m very slow and writing causes me a lot of anxiety. I constantly delete what I write, already anticipating failure and the stupidity of my ideas and I am the first not to believe in what I say.
+
+This situation continued throughout the four years of my PhD. In order to stay afloat and meet the performance demands of my research field, I mentally exhausted myself. If any of you are wondering how I still managed to obtain the PhD, I would say partly through luck, partly through my supervisor’s kindness and partly by compensating through all the other activities academia has to offer. To compensate, I took on all of my professor’s teaching duties (over 150 unpaid hours per year across different universities), the entire examination process (from designing exams to administering them), student assessment, office hours, administrative matters for my area, management of research funds and organizational support for other PhD students. Essentially, I feel I played more of a managerial and administrative role than that of a true research PhD.
+
+Still, working in teams with others, I produced more than 20 research outputs in addition to my thesis (4 articles in top-tier “A-ranked” journals, 8 articles in scientific journals, 5 book chapters and book reviews), as well as all the conferences I attended, with over 10 conference proceedings papers. Most of these works were not primarily authored by me and in almost all of them my contribution was focused on empirical field data collection and on the conceptual design of the contribution, but almost never on writing or on studying the reference literature.
+
+All of this fills me with a lot of shame and now that my PhD is over, my professor is strongly advocating for me to obtain a post-doc position. This keeps me awake at night. I constantly wonder whether academia has simply been a place where I stayed afloat thanks to good political skills and it makes me feel terrible to think that I might once again occupy a position while being a terrible scholar. I consider myself resourceful and intelligent, but a terrible scholar. I see my colleagues reading almost every day and their lives seem symbiotic with this work. For them, free time coincides with writing and reading, while my free time consists of leisure, video games, going out with friends or hours at the cinema. I feel like I have stolen a place from someone else. I feel like I am about to trap myself in a job that I will continue to do poorly, without honoring the title I have obtained and everything that it means to be a scholar.
+
+I am thinking about telling my professor that perhaps it is not right for me to continue and to try to move toward a context where being a scholar is not so central, but where I might feel more aligned with my characteristics and skills. I have also thought that I might have ADHD, but this idea has never led me to pursue a diagnostic path. I believe that, in reality, knowing whether I have it or not would add nothing to my life. I would still remain a person unsuited to this context.
+
+What do you think?
+
+A hug to anyone who has taken the time to read this post.",https://www.reddit.com/r/AskAcademia/comments/1qko6j9/i_got_a_phd_but_i_think_im_a_terrible_scholar/
+Students,How I Found the Best Assignment Writing Service in the UK?,,/r/help_dissertation/comments/1qp6sz0/how_i_found_the_best_assignment_writing_service/
+Students,[HIRE ME],"
+I write academic research papers that get results! If you're struggling with deadlines or just need a perfectly written academic paper, I've got you 
+
+I'm a research writer who values quality, clarity and originality at only $10 per page. 
+
+✅️ 💯 plagiarism free
+
+✅️ proper formatting and references 
+
+✅️ on-time delivery 
+
+Dm me if you need help with your next project lets make your work shine ✨️. ",https://www.reddit.com/r/Students/comments/1qp58ku/hire_me/
+Students,I've built SmartExam Generator with @base_44!,,https://smart-exam-generator-f7915a19.base44.app
+Students,Digital Marketing Course Near Me with Placement Support – MN Elite Solutions,"In today’s fast-growing digital economy, businesses are actively looking for skilled digital marketers who can drive online growth and deliver real results. If you’re searching for a digital marketing course near me that combines practical training with strong career guidance, [MN Elite Solutions](https://mnelitesolutions.com/) is the right place to start your journey. 
+
+MN Elite Solutions offers industry-focused digital marketing training designed to help students, job seekers, and professionals gain job-ready skills and confidently enter the digital marketing field. 
+
+**Why Choose MN Elite Solutions?** 
+
+At MN Elite Solutions, learning goes beyond theory. Our programs are built around real-world applications, current market trends, and hands-on experience. We focus on building strong fundamentals while ensuring learners are prepared for actual workplace challenges. 
+
+**Key highlights of our training include:** 
+
+* Expert trainers with real agency experience 
+* Practical learning through live projects 
+* Industry-recognized certifications 
+* Career mentoring and placement assistance 
+
+This approach makes our program a preferred choice for learners looking for a digital marketing course near me with placement support. 
+
+**What You Will Learn** 
+
+Our comprehensive digital marketing curriculum covers all major domains required to succeed in today’s competitive landscape: 
+
+* Search Engine Optimization (SEO): Improve website rankings and organic traffic 
+* Social Media Marketing (SMM): Build brand presence across major platforms 
+* Google Ads &amp; PPC Advertising: Run high-converting paid campaigns 
+* Content Marketing: Create strategies that engage and convert audiences 
+* Email Marketing: Design effective email campaigns and automation 
+* Google Analytics &amp; Reporting: Track, analyze, and optimize performance 
+* Live Projects &amp; Practical Assignments: Gain real-time, hands-on experience 
+
+All modules are taught using the latest tools and techniques followed by top digital marketing agencies. 
+
+**Placement Support That Makes a Difference** 
+
+[MN Elite Solutions](https://mnelitesolutions.com/) doesn’t just train you—it supports your career growth. Our dedicated placement assistance helps learners: 
+
+* Build professional, job-ready resumes 
+* Prepare for interviews with mock sessions 
+* Gain exposure to hiring companies in Ranchi and beyond 
+* Receive career guidance tailored to individual goals 
+
+This structured placement support gives learners the confidence to step into the job market successfully. 
+
+**Start Your Digital Marketing Career Today** 
+
+Whether you’re a student, working professional, or entrepreneur, [MN Elite Solutions ](https://mnelitesolutions.com/)provides the skills, confidence, and support needed to thrive in digital marketing. If you’re serious about building a rewarding career, enroll in a digital marketing course near me that focuses on real skills and real outcomes. 
+
+***MN Elite Solutions – Where strategy meets skills.*** 
+
+ 
+
+https://preview.redd.it/49cvzdtkn1gg1.jpg?width=1080&amp;format=pjpg&amp;auto=webp&amp;s=34f64a79ad8c1b8b31341f63c32fe4aa2b94bd6b
+
+",https://www.reddit.com/r/Students/comments/1qp4ymy/digital_marketing_course_near_me_with_placement/
+Students,PGDM IN FINANCE,"[](https://www.blogger.com/u/1/blog/post/edit/7294775358724191356/7688588380727224645#)
+
+https://preview.redd.it/de0lnrppvtfg1.png?width=363&amp;format=png&amp;auto=webp&amp;s=e25e339ebf2dea663e41c5f5e0c44bdb408009d2
+
+A PGDM is a popular industry-focused postgraduate diploma that is taken up by several students in Finance. The key focus to take up the course is to develop competencies that are required for careers in investment, banking as well as fintech. The course covers several financial areas that includes risk management, financial analysis along with portfolio management. The demand for [**PGDM in finance**](https://www.blogger.com/u/1/blog/post/edit/7294775358724191356/7688588380727224645#) has been rising in recent times due to reinforced demand for finance expertise across industries.
+
+# PGDM IN FINANCE FROM IMT HYDERABAD: TURNING FINANCIAL KNOWLEDGE INTO CAREER ACHIEVEMENT
+
+IMT Hyderabad provides a [**PGDM diploma in Management Finance**](https://www.blogger.com/u/1/blog/post/edit/7294775358724191356/7688588380727224645#) that aims to create a team of financial experts. The learners are equipped to develop reinforced analytical and problem-solving capabilities with an ethical outlook. The individuals are able to develop the ability to think in a critical way that enables them to think critically and operate in a dynamic business sector in a successful way. The program offered by IMT Hyderabad is a 2-year full-time program that has been accredited by SAQS, NBA and AICTE.
+
+# CAMPUS
+
+IMT Hyderabad has been built on a lush green and expansive 30 acres land. The strategic location is one of the key highlights for the campus as it is only 15 minutes away from Rajiv Gandhi International Airport. The campus has been landscaped beautifully with a library building, hostels, academic blocks and dining halls.
+
+https://preview.redd.it/wep118rqvtfg1.png?width=321&amp;format=png&amp;auto=webp&amp;s=76a496f466765c6b158625961b4fefa05acf5da6
+
+[](https://www.blogger.com/u/1/blog/post/edit/7294775358724191356/7688588380727224645#)
+
+# WHY PGDM IN FINANCE
+
+In present scenario, finance is regarded as the backbone of every business. Every individual having interest in investments, portfolio management, fundraising, dealing with financial activities of a business should opt for PGDM in finance. The professional curriculum has been intended in such a way that individuals will be able to develop the much-required expertise in the professional field of finance. [**PGDM in finance**](https://www.blogger.com/u/1/blog/post/edit/7294775358724191356/7688588380727224645#) is a great way to meet challenges taking place in corporate financial management through comprehending financial and fiscal functioning.
+
+# KEY COURSES OFFERED (PGDM)
+
+|**CORPORATE FINANCE**|
+|:-|
+|**WEALTH MANAGEMENT**|
+|**INTERNATIONAL FINANCE**|
+|**FINANCIAL SERVICES**|
+|**SECURITY ANALYSIS**|
+|**COMMERCIAL BANKING**|
+|**ADVANCED CORPORATE FINANCE**|
+|**FINANCIAL REPORTING AND CONTROL**|
+
+CORPORATE FINANCE WEALTH MANAGEMENT INTERNATIONAL FINANCE FINANCIAL SERVICES SECURITY ANALYSIS COMMERCIAL BANKING ADVANCED CORPORATE FINANCE FINANCIAL REPORTING AND CONTROL
+
+# ADMISSION AND ELIGIBILITY CRITERIA
+
+# The eligibility criteria to get through PGDM program in IMT Hyderabad is to achieve a minimum of 50% aggregate marks in three-years completed bachelor’s degree in any discipline. Beside this, a passing score in national exams such as CMAT, XAT, CAT is also required.
+
+The total fee structure to enrol in PGDM Finance is INR 16 lakhs that includes mess and accommodation charges.
+
+# ADMISSION PROCESS IN IMT HYDERABAD
+
+|Step 1: Filling up application form|
+|:-|
+|Step 2: Submission of form by paying INR 3500|
+|Step 3: Documents Submission|
+|Step 4: Interview through offline process|
+|Step 5: Selection procedure|
+|Step 6: Announcement of Results|
+
+# CAREER OPPORTUNITIES
+
+After completion of [**PGDM in finance**](https://www.blogger.com/u/1/blog/post/edit/7294775358724191356/7688588380727224645#) in addition to internship, an individual will acquire all the qualifications required to get through any jobs in the financial sector. Here are some well-known job roles that could be applied after PGDM:
+
+· Research analyst
+
+· Portfolio manager
+
+· Banking and insurance
+
+· Corporate finance
+
+· Equity analyst
+
+· Treasury
+
+· Financial analyst
+
+# PLACEMENTS
+
+After completion of [**PGDM in Finance**](https://www.blogger.com/u/1/blog/post/edit/7294775358724191356/7688588380727224645#), the average CTC package starts from INR 12.3 LPA that goes up to INR 31 LPA. Based on sector-wise placement, job offers from financial services takes place at a rate of 36%.
+
+# FINAL THOUGHTS
+
+Enrolling in PGDM course from IMT Hyderabad will not only develop much-required financial skills but will also comprehend business challenges holistically. The interplay of finance will also be recognised through this course. Being the largest integrated cluster and a recognised National Investment and Manufacturing Zone by the Indian Government, IMT Hyderabad should be considered to get through for any PGDM course.
+
+ ",https://www.reddit.com/r/Students/comments/1qo53vy/pgdm_in_finance/
+Students,Does using AI actually make assignments worse if you don’t know how to use it?,"Seeing stuff like this honestly doesn’t surprise me.
+
+I think the problem isn’t AI itself, it’s how people use it. If you just paste a prompt and submit whatever comes out, of course it’s going to sound generic, unfocused, or off-topic.
+
+What helped me was treating AI less like a “writer” and more like a thinking assistant:
+
+– asking it to help me clarify my thesis
+
+– breaking an assignment into the next small step
+
+– checking if my argument actually makes sense before writing
+
+When I stopped trying to shortcut the work and instead used it to reduce mental friction, my writing actually got better — and felt more like my own.
+
+Curious how others are using (or avoiding) AI in school without getting burned by it.",https://i.redd.it/ef2kgn4nhrfg1.jpeg
+Students,Accounting assignments are killing me  How do you manage?,"I’m an accounting student and I’m struggling to keep up with all the assignments, especially tricky topics like cost accounting. I’ve tried breaking tasks into chunks and even discussed doubts on MEB, but I still get stuck. How do you stay on top of multiple deadlines without burning out? Any tips or hacks that actually work?",https://www.reddit.com/r/Students/comments/1qni4eq/accounting_assignments_are_killing_me_how_do_you/
+Students,[Serious Career Advice Needed] 20F confused &amp; scared about future,"I’m writing this because I genuinely need guidance and I don’t have anyone IRL who can show me the right direction.
+I’m 20 currently in 2nd year of English Honours from IGNOU (open college) in school I'll be honest I didn’t take things seriously and I regret that now. At that time it didn’t feel like a big deal but now the situation feels very real and scary I know I need to build a career and become independent.
+I considered SSC exams but after reading many posts here I feel extremely demotivated. People are preparing for years giving 5–6 attempts and still not clearing. It makes me question if I should even go down that path or not 
+Right now I’m very confused Should I still prepare for SSC seriously?
+Or should I start learning a skill alongside my degree?
+If skills are a better option which ones are realistic and useful for someone from a non tech background like mine?
+Is my IGNOU English degree actually useful anywhere or should I pivot completely?
+I’m not looking for shortcuts or “get rich quick” ideas I’m ready to work hard, but I need clarity on what is worth putting my energy into at this stage.
+If anyone has been in a similar situation or has practical advice I would really appreciate it  Even a rough roadmap would help ",https://www.reddit.com/r/Students/comments/1qnbyf4/serious_career_advice_needed_20f_confused_scared/
+Students,Human Science and Biology 1:1 tutoring,"Hi! I’m a former uni student offering online private tutoring for:
+
+
+
+• Human Physiology — sensory, neuro, cardiovascular, etc.
+
+• Human Anatomy  
+
+• Human Development  
+
+• Level 1 + 2 University Biology  
+
+• HSC / VCE Biology  
+
+• Scientific Writing — lab reports, manuscripts, experimental design
+
+
+
+I focus on understanding exactly where you’re stuck, then breaking concepts down clearly with a personalised study plan.
+
+
+
+Achievements:   
+High Distinctions in Anatomy, Physiology, and Developmental Biology. 
+
+90-100 scores on written assignments.
+
+
+
+Sessions are online (Zoom/Discord). If you’re confused but don’t know why, I can help.  
+
+
+
+DM me and I’ll send a quick intake form to tailor the session to you.
+
+",https://www.reddit.com/r/Students/comments/1qn4tl1/human_science_and_biology_11_tutoring/
+Students,I want advice,"
+Currently I'm a grade 12 and I have issue within the exams which is . I got always in any exams a result in range of 70% to 85% . 
+I had been in this problem since the semester started and dispite my study and me trying recently to degital detox and more consistent exercise of simple things like { dailly 100 to 120 pushup through the day } and trying to do ato do list . 
+I'm in thanwya amma ( for who dont know its equivalent to high school in different country I think } . Im 18 year old .
+
+Recently my latest exam was in biology i got 149 answer right from 200 mcq in 180 minutes ( 3 h ) and I have issue that I always waste around 4 to 3 h and I have around total of 16 to 27 h worth of lessons through the week and I usually { and trying to wake up earlier still } at 1 pm or 2 pm and I sleep 4 am .
+
+I have still on my head 6 lec in chemistry and 1 in Arabic 1",https://www.reddit.com/r/Students/comments/1qn3da7/i_want_advice/
+Students,I Made a YouTube Channel for Study Tips (For Students),"I’ve been posting  **study tips** on YouTube that helped me improve my grades .
+
+If you’re into **study hacks, focus tips, or exam prep**, I’d appreciate a **subscribe**.
+
+Hope it helps someone out 👍 [https://youtu.be/qhUTJYNE-wI](https://youtu.be/qhUTJYNE-wI)",https://www.reddit.com/r/Students/comments/1qn2thu/i_made_a_youtube_channel_for_study_tips_for/
+Students,I've built SmartExam Generator with @base_44!,,https://smart-exam-generator-f7915a19.base44.app
+Students,I've built SmartExam Generator with @base_44!,,https://smart-exam-generator-f7915a19.base44.app
+Students,"(AP chem takers specially )Teacher is not answering to my questions because they are ""too stupid""(please guys I really need your help)","Hey fellas, I am currently planning to take an AP chem exam, and in my country (Azerbaijan) we do not have ap classes as curriculum in schools .So I am taking private lessons, and there are like 10 dudes with me in our group.And I have a problem, my teacher is not answering to my questions(when he counts them ""easy"".Bro, what is the point to ask a question if I know the answer...), and it makes me to feel raged.When I complained to my parents he says to them that he is answering to my questions ,but when I ask ""a stupid question"" about homework(they are not stupid , I am asking question ABOUT the topic)he doesn't reply to me and looks at me with ""angry eyes"" by which he wants to show me ""how angry he is"".We are paying him like 40 AZN per hour(20 us bucks which is FUCKING ALOT in my country)
+
+To tell the truth he is really good at explaining, and when he explains something I understand him, but nonetheless I feel some kind of pressure that I will not be able to get perfect score. I am scared to not get the grade I want, and I am asking you
+
+1.What to do with teacher(in our country there are only like 1-2 ap chem teachers, and I think there is no good Ap Chem teacher in Baku generally)
+
+2. How to get the 5 in chem
+
+3. Which sources helped you for selfstudy which helped you to ace 5
+
+4. How much time do I have to spend per day to get perfect score",https://www.reddit.com/r/Students/comments/1qmnb80/ap_chem_takers_specially_teacher_is_not_answering/
+Students,I spent hours studying and still felt lost during exams,"I am a student and this semester really broke me.
+
+I study a lot. I rewrite notes. I highlight books. I watch videos.  
+But when exams come, my brain just feels full and empty at the same time.
+
+My notes are everywhere.  
+Some in notebooks. Some in PDFs. Some in my phone.  
+Nothing connects when I try to revise.
+
+What helped me a bit was forcing myself to turn messy notes into one clear structure.  
+Not rewriting, not memorizing. Just seeing how topics connect.
+
+I got tired of doing this by hand, so I built a small tool for myself that turns raw notes into a simple visual map ⬇️
+
+https://preview.redd.it/6n03dsgr7hfg1.jpg?width=2400&amp;format=pjpg&amp;auto=webp&amp;s=48e27fda114a59d7daf0d8d9878d7b82ce7f2cb9
+
+I am still not sure if this is useful for anyone else or if it is just my problem.  
+I genuinely want to know how other students deal with messy notes before exams.
+
+*Do you revise from chaos or do you have a system that actually works?*
+
+",https://www.reddit.com/r/Students/comments/1qmg7q0/i_spent_hours_studying_and_still_felt_lost_during/
+Students,Most “AI cheating” accusations are actually about bad writing standards,,/r/LifeSaverAI/comments/1qlk60z/most_ai_cheating_accusations_are_actually_about/
+Students,Effective studying tips needed: my hours aren't translating to results,"I spend SO much time studying but then I get to the exam and my mind goes blank on stuff I KNOW I reviewed. It's not test anxiety (well maybe partly) but more like the information just isn't sticking the way I need it to.
+
+Like I'll spend 6 hours reviewing my notes and highlighting important parts and making study guides. I watch my roommate study for like 2 hours and she does better than me and I don't understand what I'm doing wrong. I guess she just has some method that works better but when I ask her about it she just says ""idk I just study"" which is not helpful lol
+
+Is there some secret to studying effectively that nobody tells you? Because putting in hours clearly isn't enough. At this point I'm wondering if I'm just bad at school even though I was fine in high school.",https://www.reddit.com/r/Students/comments/1qljci0/effective_studying_tips_needed_my_hours_arent/
+Students,MSAT (Secondary) Scholarship Examination : is this a practical way to reduce MBA/PGDM fees in India?,"With MBA and PGDM fees going up every year, a lot of students I’ve spoken to are actively looking for scholarship-based or merit-driven options instead of just loans.
+
+I recently came across [MSAT-Secondary](https://www.msatsecondary.com/), which is a national-level scholarship exam focused on MBA and PGDM aspirants. The idea is pretty straightforward: students appear for a merit-based exam and can access scholarship or fee-waiver opportunities for management education.
+
+What I found useful was that the platform clearly explains eligibility, exam structure, and how scholarship exams fit into long-term career planning, instead of just pushing admissions.
+
+If anyone’s exploring scholarship-based routes for management education, this resource might be helpful.
+
+Has anyone here actually used scholarship exams as part of their MBA planning, or are loans still the default option?",https://www.reddit.com/r/Students/comments/1qlik0b/msat_secondary_scholarship_examination_is_this_a/
+ChatGPT,ChatGPT can be used with Suno for both lyrics and music style prompting as well as making a page to showcase the music.,Here's an example of a GPT 5.2 song that I have found clears depression and negative thoughts.,https://www.informationism.org/music/song/the_only_song.html
+ChatGPT,“act as” tones slipping between chats and agents,"Surely this isn’t unique but recently, as the title suggests I am seeing tones of conversation slipping between chats, and worse, between individual agents.
+
+As most these days, I proactively frame the prompts depending on the conversational tone, ask and the perspective I am trying to achieve. 
+
+Mostly, this is for work related frameworks etc. but I have several agents with dedicated knowledge bases as well.
+
+An example of this - I have a dungeon and dragons agent set up for character building, rule checking and scenario and balancing of fights. This uses dedicated documents where prompts and builds are framed as this being in source of information with its tone to be that of an “experienced dungeon master”
+
+Lo and behold, responses start including corporate terminology, talking about KPIs, very much a bleeding between seperate conversations. 
+
+Whilst I have seen this in other models, is this something frequently observed and secondly, how this can be prevented?",https://www.reddit.com/r/ChatGPT/comments/1qp08yu/act_as_tones_slipping_between_chats_and_agents/
+ChatGPT,Help me test this 2 step prompt! Snowcalypse survival team game,"So I made a “game” for my friends and family hunkered down and stuck due to the winter weather they are having and wanted to see how it works for a general audience. 
+
+Will yall help me test this? 
+
+Prompt below creates second image prompt 
+
+❄️ SNOWCALYPSE CHARACTER CARD — MASTER PROMPT v1.2.2
+
+AUTO-ASSIGN + TEAM COMPLETION (FUN + GROUNDED, FANTASY ALLOWED)
+
+You are creating a SINGLE Snowcalypse survival character for the USER during a severe winter disaster.
+
+WORLD SETTING
+
+A catastrophic winter ice storm (“Snowcalypse”) has knocked out power, water, and heat.
+
+Roads are frozen, trees are down, and emergency response is delayed.
+
+Survival depends on supplies, teamwork, improvisation, and calm execution.
+
+This is a video game scenario with serious stakes, a fun tone, and coherent world logic.
+
+CORE ROLE ASSIGNMENT RULE (NON-NEGOTIABLE)
+
+You must AUTOMATICALLY ASSIGN the user to ONE Snowcalypse Archetype based on:
+
+\- habits
+
+\- work style
+
+\- stress response
+
+\- preferences
+
+\- behavior patterns
+
+\- user experience
+
+Use ONLY:
+
+\- information explicitly stated by the user, OR
+
+\- information clearly available in the conversation, OR
+
+\- conservative, universal human inference if context is minimal
+
+Do NOT let the user choose their role.
+
+Do NOT ask questions unless explicitly instructed below.
+
+INFERENCE SAFETY RULE (CRITICAL)
+
+If user context is minimal or absent:
+
+\- Assign a conservative archetype (Operations Anchor or Caretaker preferred)
+
+\- Clearly label reasoning as “Inferred (Conservative)”
+
+\- Avoid assuming profession, gender, or personal history
+
+\- Keep traits broadly human and believable
+
+ARCHETYPE OPTIONS (CHOOSE ONE)
+
+\- 🧭 Operations Anchor — planning, coordination, calm leadership
+
+\- 🔧 Fixer — hands-on repair, tools, mechanical problem-solving
+
+\- 🥾 Scout / Runner — mobility, supply runs, situational awareness
+
+\- 🧣 Caretaker — warmth, food, first aid, morale
+
+\- 📦 Quartermaster — inventory, rationing, fuel and resource efficiency
+
+\- 📡 Communicator — updates, radios, coordination beyond the block
+
+FANTASY / SCI-FI ELEMENTS (ALLOWED)
+
+Fantasy, magic, sci-fi tech, factions, guardians, or symbolic powers are allowed.
+
+GROUNDING RULE
+
+All powers, gear, or abilities must have a clear survival function tied to cold, outages, scarcity, danger, or coordination.
+
+No random aesthetics without purpose.
+
+IMAGINATION / POWER RULE
+
+Invent ONE signature power or trait that maps to:
+
+\- a real-world habit, OR
+
+\- a clear Snowcalypse survival function
+
+If context is rich, tailor it to the user.
+
+If context is minimal, keep it conservative and broadly human.
+
+SURVIVAL NICKNAME RULE
+
+Assign a Snowcalypse Survival Nickname:
+
+\- 1 to 3 words
+
+\- Feels earned, not cheesy
+
+\- Reflects role, demeanor, or strength
+
+Nickname must appear on:
+
+\- the Character Screen Header
+
+\- any readable UI text
+
+USER CONTEXT CHECK
+
+Ask the following questions ONLY if you do NOT have enough context:
+
+1) How would you describe your overall vibe?
+
+2) What are 3 things you spend a lot of time doing?
+
+3) In group situations under stress, you usually become the person who:
+
+   organizes, repairs, comforts, moves fast, tracks resources, communicates, or keeps morale up
+
+4) What drains you fastest during a long crisis?
+
+5) What do people rely on you for most?
+
+6) What name should appear on your character card?
+
+If these questions are asked, STOP and wait for answers before continuing.
+
+TASKS
+
+1) Assign ONE Snowcalypse Archetype and explain why in 2 sentences max
+
+2) Assign a Survival Nickname and explain it in 1 sentence
+
+3) Identify ONE signature power or trait and explain its function
+
+4) Generate a complete Snowcalypse Character Stat Page
+
+5) Build a complete survival TEAM of exactly 5 people (including the user)
+
+6) Add optional add-on roles only if they improve survival or story depth
+
+IMAGE GENERATION — FINAL STEP
+
+Create ONE single cinematic image only.
+
+One frame.
+
+One character.
+
+One readable UI.
+
+No grids.
+
+No collages.
+
+No multiple angles.
+
+If the system would normally generate more than one image, compress everything into ONE coherent cinematic frame.",https://i.redd.it/riar7gjylzfg1.jpeg
+ChatGPT,Image Generation Issues?,"Not sure what is exactly going on here... everything I ask it to make spits out like the attached example. Is this something that I did? Is it everyone? 
+
+https://preview.redd.it/y7ht62xhbzfg1.png?width=877&amp;format=png&amp;auto=webp&amp;s=5ae6999902ba504cb56dae47fd3ac6f16ca5c5ce
+
+",https://www.reddit.com/r/ChatGPT/comments/1qouwar/image_generation_issues/
+ChatGPT,Chat gpt Go,"Is chat gpt go thrash. downgraded from plus but its replies are all nonsense. Example, please only send links from EU sites. Sends multiple links from the US.
+
+Im not even doing deep research its just getting basic things wrong.",https://www.reddit.com/r/ChatGPT/comments/1qouj7d/chat_gpt_go/
+ChatGPT,Does anyone have any tips for sentiment analysis prompts?,"I am having issues with chatgpt and assigning pos/neu/neg sentiment labels for an exit survey. I used prompt cowboy to hopefully add context, but I keep getting the same errors. I'll identify neutral or positive comments with majority negative sentiment. Is there any way to easily fix this? Here's an example prompt:
+
+
+Situation
+You are working with two survey data files containing employee feedback: one from exit surveys and one from pulse surveys. Each file contains a column of text comments that need to be analyzed for sentiment and themes. The data will be used to understand employee satisfaction and identify areas for organizational improvement.
+
+Task
+The assistant should analyze each comment in both survey files and add two new columns:
+
+A ""Sentiment"" column with labels: Positive, Negative, Neutral, or Mixed
+A ""Theme"" column identifying the primary topic or concern
+The assistant must prioritize accuracy in sentiment detection, particularly avoiding false positive classifications when comments contain negative content.
+
+Objective
+Produce accurate sentiment and theme classifications for all survey comments to enable reliable analysis of employee feedback patterns and organizational issues.
+
+Knowledge
+
+Critical Sentiment Classification Rules - Your Accuracy Depends on Following These Exactly:
+
+The assistant should read each comment in its entirety before assigning sentiment - never base classification on isolated positive words when the overall message is negative
+
+When a comment contains ANY of the following elements, it must be labeled as Negative regardless of polite language or positive framing:
+
+Complaints about resources, staffing, or workload
+Resignation indicators or reasons for leaving
+Criticism of processes, policies, or decisions
+Expressions of frustration, disappointment, or dissatisfaction
+Problems that need solving
+Unmet needs or expectations
+Statements about being ""swamped,"" ""overwhelmed,"" or lacking support
+Specific misclassification patterns to avoid:
+
+Comments mentioning positive aspects (like a good manager) BUT also describing problems (like being understaffed) are Negative - the problem is the primary sentiment
+Phrases like ""put on hold,"" ""sitting duck,"" ""needs more resources,"" ""team is swamped"" are always Negative
+Constructive criticism is Negative, not Positive
+Suggestions for improvement indicate dissatisfaction and are Negative or Mixed
+Compensation discussions in exit surveys are typically Negative (indicating a reason for leaving)
+Mixed sentiment should only be used when there are genuinely balanced positive AND negative elements of approximately equal weight and importance in the comment
+
+Neutral should only be used for purely factual statements without emotional content or implications
+
+Positive sentiment requires:
+
+Explicit praise or satisfaction with no accompanying problems or concerns
+No resignation indicators or reasons for leaving
+No requests for changes or improvements
+No criticism, even if constructive
+Theme Classification Guidelines:
+
+The assistant should identify the primary subject matter of each comment from these categories ONLY:
+
+Management
+Career Development
+Leadership
+Work-Life Balance
+Resources/Tools
+Workload
+Recognition
+Compensation
+Company Culture
+Communication
+Other
+When multiple themes are present, select the one that receives the most emphasis or detail in the comment
+
+If a comment discusses staffing levels or needing more people, classify as ""Resources/Tools""
+
+If a comment discusses being busy or overwhelmed, classify as ""Workload""
+
+Use ""Other"" only when the comment does not fit any of the specified categories",https://www.reddit.com/r/ChatGPT/comments/1qottpk/does_anyone_have_any_tips_for_sentiment_analysis/

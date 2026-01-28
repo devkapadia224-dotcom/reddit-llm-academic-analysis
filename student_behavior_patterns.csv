@@ -1,0 +1,429 @@
+Pattern,Count
+chatgpt + essay,108
+chatgpt + plagiarism,107
+chatgpt + professor,63
+plagiarism + turnitin,54
+chatgpt + turnitin,47
+burnout + chatgpt,44
+essay + plagiarism,41
+essay + turnitin,40
+chatgpt + exam,37
+chatgpt + mental health,34
+chatgpt + homework,33
+chatgpt + coding,32
+chatgpt + stress,31
+essay + professor,28
+ai detection + turnitin,27
+chatgpt + essay + plagiarism,26
+ai detection + plagiarism,26
+chatgpt + uk,26
+chatgpt + plagiarism + turnitin,24
+ai detection + chatgpt,23
+professor + turnitin,22
+academic integrity + chatgpt,22
+plagiarism + professor,21
+ai detection + essay,20
+chatgpt + essay + turnitin,19
+coding + computer science,19
+burnout + mental health,16
+ai detection + plagiarism + turnitin,15
+homework + professor,15
+essay + plagiarism + turnitin,15
+chatgpt + writing style,14
+essay + writing style,14
+burnout + stress,14
+chatgpt + research papers,13
+ai detection + professor,13
+chatgpt + essay + professor,12
+chatgpt + computer science,12
+burnout + coding,12
+coding + data science,11
+essay + professor + turnitin,11
+exam + homework,11
+essay + exam,11
+essay + stress,11
+academic integrity + plagiarism,10
+computer science + software engineering,10
+burnout + chatgpt + stress,10
+ai detection + chatgpt + plagiarism,10
+mental health + stress,10
+burnout + chatgpt + mental health,10
+chatgpt + plagiarism + professor,9
+academic integrity + ai detection,9
+ai detection + essay + plagiarism,9
+academic integrity + turnitin,9
+academic integrity + essay,9
+exam + professor,9
+ai detection + chatgpt + essay,9
+chatgpt + essay + exam,9
+computer science + data science,9
+coding + homework,8
+chatgpt + professor + turnitin,8
+burnout + mental health + stress,8
+chatgpt + essay + writing style,8
+chatgpt + homework + professor,8
+essay + homework,8
+computer science + homework,8
+ai detection + essay + turnitin,8
+chatgpt + mental health + stress,8
+coding + software engineering,7
+essay + uk,7
+computer science + professor,7
+coding + exam,7
+plagiarism + professor + turnitin,7
+academic integrity + chatgpt + plagiarism,7
+coding + professor,6
+chatgpt + exam + homework,6
+essay + mental health,6
+chatgpt + essay + homework,6
+ai detection + chatgpt + professor,6
+ai detection + chatgpt + turnitin,6
+academic integrity + professor,6
+academic integrity + ai detection + turnitin,6
+coding + essay,6
+coding + plagiarism,6
+professor + stress,6
+coding + computer science + data science,6
+ai detection + essay + professor,5
+plagiarism + writing style,5
+chatgpt + plagiarism + writing style,5
+mental health + professor,5
+exam + plagiarism,5
+essay + plagiarism + professor,5
+coding + stress,5
+chatgpt + essay + stress,5
+computer science + exam,5
+chatgpt + exam + professor,5
+plagiarism + uk,5
+academic integrity + chatgpt + essay,5
+mental health + uk,5
+ai detection + professor + turnitin,5
+academic integrity + chatgpt + professor,5
+turnitin + writing style,5
+ai detection + plagiarism + professor,4
+exam + stress,4
+burnout + exam,4
+homework + mental health,4
+burnout + essay,4
+coding + computer science + exam,4
+chatgpt + professor + stress,4
+computer science + essay,4
+chatgpt + quiz,4
+chatgpt + coding + data science,4
+chatgpt + data science,4
+homework + plagiarism,4
+academic integrity + ai detection + chatgpt,4
+stress + uk,4
+academic integrity + ai detection + plagiarism,4
+chatgpt + coding + homework,4
+plagiarism + stress,4
+chatgpt + united states,4
+chatgpt + exam + plagiarism,4
+chatgpt + essay + uk,4
+coding + uk,4
+computer science + uk,4
+chatgpt + coding + computer science,4
+stress + turnitin,4
+academic integrity + plagiarism + turnitin,4
+chatgpt + mental health + uk,4
+academic integrity + chatgpt + turnitin,4
+academic integrity + essay + plagiarism,4
+academic integrity + essay + turnitin,4
+essay + turnitin + writing style,3
+academic integrity + homework,3
+exam + mental health,3
+chatgpt + essay + mental health,3
+exam + homework + professor,3
+burnout + chatgpt + essay,3
+chatgpt + plagiarism + stress,3
+turnitin + uk,3
+plagiarism + research papers,3
+chatgpt + stress + uk,3
+homework + stress,3
+coding + plagiarism + professor,3
+professor + quiz,3
+academic integrity + ai detection + essay,3
+essay + research papers,3
+academic integrity + chatgpt + homework,3
+chatgpt + coding + essay,3
+chatgpt + coding + uk,3
+chatgpt + stress + turnitin,3
+exam + uk,3
+chatgpt + homework + plagiarism,3
+computer science + homework + professor,3
+chatgpt + plagiarism + uk,3
+essay + plagiarism + uk,3
+essay + plagiarism + writing style,3
+coding + mental health,3
+exam + quiz,3
+exam + turnitin,3
+burnout + chatgpt + coding,3
+professor + writing style,3
+data science + software engineering,3
+computer science + stress,3
+essay + professor + writing style,3
+computer science + data science + software engineering,3
+professor + quiz + turnitin,2
+chatgpt + computer science + data science,2
+essay + homework + professor,2
+academic integrity + mental health,2
+essay + exam + homework,2
+academic integrity + uk,2
+chatgpt + software engineering,2
+mental health + plagiarism,2
+academic integrity + writing style,2
+mental health + turnitin,2
+chatgpt + coding + software engineering,2
+burnout + data science,2
+essay + plagiarism + stress,2
+academic integrity + plagiarism + stress,2
+academic integrity + stress,2
+burnout + coding + data science,2
+chatgpt + coding + professor,2
+coding + computer science + uk,2
+coding + computer science + software engineering,2
+ai detection + writing style,2
+essay + stress + turnitin,2
+homework + mental health + professor,2
+computer science + homework + mental health,2
+burnout + homework + mental health,2
+computer science + mental health,2
+burnout + homework,2
+burnout + computer science,2
+burnout + exam + mental health,2
+burnout + exam + stress,2
+chatgpt + exam + first generation,2
+chatgpt + first generation,2
+academic integrity + ai detection + writing style,2
+exam + mental health + stress,2
+exam + research papers,2
+research papers + turnitin,2
+chatgpt + essay + research papers,2
+chatgpt + professor + writing style,2
+quiz + turnitin,2
+ai detection + essay + writing style,2
+academic integrity + essay + writing style,2
+coding + data science + software engineering,2
+exam + first generation,2
+chatgpt + plagiarism + research papers,2
+ai detection + homework,2
+essay + mental health + turnitin,2
+academic integrity + chatgpt + coding,2
+ai detection + coding,2
+exam + software engineering,2
+burnout + uk,2
+essay + turnitin + uk,2
+ai detection + chatgpt + homework,2
+chatgpt + coding + exam,2
+burnout + mental health + uk,2
+academic integrity + mental health + turnitin,2
+exam + plagiarism + turnitin,2
+chatgpt + computer science + homework,2
+chatgpt + coding + plagiarism,2
+ai detection + essay + homework,2
+academic integrity + chatgpt + uk,2
+plagiarism + turnitin + uk,2
+academic integrity + plagiarism + uk,2
+coding + homework + professor,2
+academic integrity + coding,2
+essay + homework + plagiarism,2
+academic integrity + essay + mental health,2
+chatgpt + homework + research papers,1
+mental health + plagiarism + turnitin,1
+academic integrity + ai detection + research papers,1
+academic integrity + data science,1
+academic integrity + research papers + turnitin,1
+ai detection + research papers + turnitin,1
+chatgpt + coding + research papers,1
+essay + professor + quiz,1
+essay + quiz,1
+professor + research papers,1
+coding + research papers,1
+homework + professor + research papers,1
+essay + quiz + turnitin,1
+academic integrity + research papers,1
+homework + research papers,1
+chatgpt + professor + research papers,1
+ai detection + research papers,1
+essay + professor + stress,1
+first generation + plagiarism + research papers,1
+exam + plagiarism + research papers,1
+mental health + stress + uk,1
+professor + uk,1
+coding + exam + uk,1
+computer science + exam + uk,1
+ai detection + stress,1
+ai detection + uk,1
+ai detection + essay + stress,1
+ai detection + essay + uk,1
+ai detection + stress + uk,1
+essay + stress + uk,1
+data science + uk,1
+software engineering + uk,1
+essay + mental health + uk,1
+data science + essay,1
+coding + computer science + essay,1
+coding + data science + essay,1
+computer science + data science + essay,1
+first generation + plagiarism,1
+first generation + research papers,1
+chatgpt + exam + research papers,1
+chatgpt + first generation + plagiarism,1
+exam + first generation + plagiarism,1
+exam + first generation + research papers,1
+chatgpt + first generation + research papers,1
+chatgpt + homework + stress,1
+academic integrity + chatgpt + data science,1
+essay + homework + mental health,1
+uk + united states,1
+chatgpt + stress + united states,1
+chatgpt + uk + united states,1
+stress + uk + united states,1
+exam + professor + turnitin,1
+burnout + chatgpt + data science,1
+software engineering + stress,1
+coding + software engineering + stress,1
+burnout + united states,1
+burnout + chatgpt + united states,1
+burnout + coding + exam,1
+burnout + essay + stress,1
+burnout + quiz,1
+burnout + chatgpt + quiz,1
+chatgpt + exam + quiz,1
+chatgpt + professor + quiz,1
+exam + professor + quiz,1
+coding + computer science + stress,1
+professor + turnitin + writing style,1
+quiz + research papers,1
+exam + quiz + research papers,1
+stress + united states,1
+chatgpt + homework + mental health,1
+academic integrity + coding + data science,1
+burnout + essay + mental health,1
+computer science + united states,1
+mental health + plagiarism + uk,1
+mental health + turnitin + uk,1
+burnout + chatgpt + uk,1
+computer science + essay + stress,1
+exam + homework + stress,1
+computer science + essay + software engineering,1
+homework + quiz,1
+coding + exam + homework,1
+essay + software engineering,1
+burnout + coding + computer science,1
+chatgpt + computer science + software engineering,1
+chatgpt + data science + software engineering,1
+coding + computer science + homework,1
+coding + computer science + mental health,1
+coding + homework + mental health,1
+essay + first generation,1
+chatgpt + coding + stress,1
+coding + essay + stress,1
+burnout + chatgpt + homework,1
+burnout + essay + homework,1
+burnout + stress + uk,1
+exam + writing style,1
+essay + mental health + plagiarism,1
+chatgpt + exam + stress,1
+academic integrity + coding + essay,1
+academic integrity + chatgpt + writing style,1
+academic integrity + plagiarism + writing style,1
+ai detection + chatgpt + writing style,1
+academic integrity + mental health + plagiarism,1
+ai detection + plagiarism + writing style,1
+academic integrity + ai detection + homework,1
+stress + writing style,1
+essay + stress + writing style,1
+chatgpt + computer science + uk,1
+data science + exam,1
+academic integrity + ai detection + coding,1
+coding + data science + exam,1
+computer science + data science + exam,1
+chatgpt + computer science + essay,1
+chatgpt + computer science + exam,1
+computer science + essay + exam,1
+academic integrity + mental health + uk,1
+ai detection + mental health,1
+mental health + writing style,1
+academic integrity + ai detection + mental health,1
+academic integrity + mental health + writing style,1
+academic integrity + turnitin + writing style,1
+academic integrity + coding + homework,1
+academic integrity + coding + plagiarism,1
+academic integrity + essay + homework,1
+academic integrity + stress + uk,1
+academic integrity + ai detection + professor,1
+mental health + professor + stress,1
+chatgpt + computer science + professor,1
+academic integrity + chatgpt + mental health,1
+chatgpt + mental health + professor,1
+academic integrity + essay + uk,1
+coding + homework + plagiarism,1
+chatgpt + exam + uk,1
+coding + essay + plagiarism,1
+academic integrity + chatgpt + stress,1
+coding + essay + homework,1
+academic integrity + homework + plagiarism,1
+plagiarism + stress + uk,1
+ai detection + homework + plagiarism,1
+ai detection + coding + plagiarism,1
+coding + turnitin,1
+coding + plagiarism + turnitin,1
+ai detection + coding + homework,1
+ai detection + homework + professor,1
+ai detection + coding + essay,1
+ai detection + chatgpt + coding,1
+homework + turnitin,1
+ai detection + essay + mental health,1
+ai detection + mental health + turnitin,1
+ai detection + mental health + writing style,1
+exam + mental health + professor,1
+burnout + computer science + mental health,1
+burnout + computer science + professor,1
+plagiarism + turnitin + writing style,1
+burnout + homework + professor,1
+burnout + mental health + professor,1
+exam + turnitin + writing style,1
+computer science + mental health + professor,1
+exam + plagiarism + writing style,1
+chatgpt + turnitin + writing style,1
+exam + homework + mental health,1
+chatgpt + exam + writing style,1
+professor + software engineering,1
+chatgpt + exam + turnitin,1
+chatgpt + mental health + turnitin,1
+plagiarism + stress + turnitin,1
+academic integrity + quiz,1
+academic integrity + chatgpt + quiz,1
+homework + software engineering,1
+professor + stress + turnitin,1
+burnout + chatgpt + exam,1
+chatgpt + turnitin + uk,1
+chatgpt + exam + mental health,1
+burnout + computer science + homework,1
+chatgpt + mental health + plagiarism,1
+ai detection + turnitin + writing style,1
+computer science + homework + software engineering,1
+essay + mental health + writing style,1
+mental health + turnitin + writing style,1
+research papers + writing style,1
+chatgpt + research papers + writing style,1
+essay + plagiarism + research papers,1
+essay + research papers + writing style,1
+plagiarism + research papers + writing style,1
+academic integrity + turnitin + uk,1
+homework + professor + software engineering,1
+computer science + professor + software engineering,1
+academic integrity + professor + turnitin,1
+burnout + professor,1
+essay + exam + professor,1
+academic integrity + essay + professor,1
+research papers + software engineering,1
+chatgpt + essay + united states,1
+first generation + homework,1
+essay + united states,1
+chatgpt + first generation + homework,1
+exam + first generation + homework,1
+computer science + plagiarism,1
+homework + plagiarism + professor,1
+data science + homework,1
